@@ -1,0 +1,44 @@
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+body {
+  width: 100vw;
+  height: 100vh;
+  background-color: #ffffff;
+  
+  
+  padding: 10vh 25vw;       /* now we have 50% page left for the content and 50% id the padding  */
+}
+
+.image-card {
+  width: 100%;               
+  height: 100%;              
+  border: 1px solid #333;    
+}
+
+.image-card img {
+  display: block;            
+  width: 100%;               
+  height: 85%;               
+  object-fit: cover;               /*to fit the frame */
+}
+
+.interactive-btn {
+  display: block;            
+  width: 100%;               
+  height: 15%;               
+  
+  background: linear-gradient(to right, #fa278d, #19f8e2, #35f565);
+  color:white;
+  font-size: 1.1rem;
+  font-weight: 500;
+  cursor: pointer;
+  
+   border: none;             
+  outline: none; 
+}
